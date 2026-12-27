@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# front-end build
+dist/
+
+# Rust / Tauri build output
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# local files
+.freebuff/
+*.log
+.DS_Store
+Thumbs.db
